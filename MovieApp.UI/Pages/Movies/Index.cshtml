@@ -1,0 +1,59 @@
+@page
+@model MovieLibrary.UI.Pages.Movies.IndexModel
+
+@{
+    ViewData["Title"] = "Movie Collection";
+}
+
+<div class="page-header mb-4">
+    <div class="d-flex justify-content-between align-items-center">
+        <div>
+            <h1 class="display-5 fw-bold">Movie Collection</h1>
+            <p class="lead text-muted">Manage your film library</p>
+        </div>
+        <a asp-page="Create" class="btn btn-primary btn-lg">
+            <i class="fas fa-plus me-2"></i> Add Movie
+        </a>
+    </div>
+</div>
+
+<div class="card">
+    <div class="card-body p-0">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th class="ps-4">Title</th>
+                        <th>Director</th>
+                        <th>Genre</th>
+                        <th>Release Date</th>
+                        <th class="text-end pe-4">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model.Movie) {
+                        <tr>
+                            <td class="ps-4 fw-bold">@Html.DisplayFor(modelItem => item.Title)</td>
+                            <td>@Html.DisplayFor(modelItem => item.Director!.FirstName)</td>
+                            <td>
+                                <span class="badge bg-primary">@Html.DisplayFor(modelItem => item.Genre.Name)</span>
+                            </td>
+                            <td>@item.ReleaseDate.ToString("MMM d, yyyy")</td>
+                            <td class="text-end pe-4 action-buttons">
+                                <a asp-page="./Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-primary">
+                                    <i class="fas fa-pencil-alt"></i>
+                                </a>
+                                <a asp-page="./Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a asp-page="./Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger">
+                                    <i class="fas fa-trash"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

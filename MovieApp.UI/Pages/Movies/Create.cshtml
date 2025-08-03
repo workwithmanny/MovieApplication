@@ -1,0 +1,62 @@
+@page
+@model MovieLibrary.UI.Pages.Movies.CreateModel
+
+@{
+    ViewData["Title"] = "Add New Movie";
+}
+
+<div class="page-header mb-4">
+    <h1 class="display-5 fw-bold">@ViewData["Title"]</h1>
+    <p class="lead text-muted">Fill in the details below to add a new movie</p>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <form method="post" class="row g-3">
+            <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+            
+            <div class="col-md-6">
+                <label asp-for="Movie.Title" class="form-label">Movie Title</label>
+                <input asp-for="Movie.Title" class="form-control" placeholder="Enter movie title">
+                <span asp-validation-for="Movie.Title" class="text-danger small"></span>
+            </div>
+            
+            <div class="col-md-6">
+                <label asp-for="Movie.ReleaseDate" class="form-label">Release Date</label>
+                <input asp-for="Movie.ReleaseDate" class="form-control">
+                <span asp-validation-for="Movie.ReleaseDate" class="text-danger small"></span>
+            </div>
+            
+            <div class="col-md-6">
+                <label asp-for="Movie.DirectorId" class="form-label">Director</label>
+                <select asp-for="Movie.DirectorId" class="form-select" asp-items="ViewBag.DirectorId">
+                    <option value="">Select Director</option>
+                </select>
+                <span asp-validation-for="Movie.DirectorId" class="text-danger small"></span>
+            </div>
+            
+            <div class="col-md-6">
+                <label asp-for="Movie.GenreId" class="form-label">Genre</label>
+                <select asp-for="Movie.GenreId" class="form-select" asp-items="ViewBag.GenreId">
+                    <option value="">Select Genre</option>
+                </select>
+                <span asp-validation-for="Movie.GenreId" class="text-danger small"></span>
+            </div>
+            
+            <div class="col-12 mt-4">
+                <div class="d-flex justify-content-end gap-2">
+                    <a asp-page="Index" class="btn btn-outline-secondary">
+                        <i class="fas fa-times me-1"></i> Cancel
+                    </a>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-save me-1"></i> Save Movie
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
