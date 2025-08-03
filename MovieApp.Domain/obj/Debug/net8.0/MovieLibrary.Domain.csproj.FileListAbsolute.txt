@@ -1,0 +1,12 @@
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/bin/Debug/net8.0/MovieApp.Domain.deps.json
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/bin/Debug/net8.0/MovieApp.Domain.dll
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/bin/Debug/net8.0/MovieApp.Domain.pdb
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/MovieApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/MovieApp.Domain.AssemblyInfoInputs.cache
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/MovieApp.Domain.AssemblyInfo.cs
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/MovieApp.Domain.csproj.CoreCompileInputs.cache
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/MovieApp.Domain.sourcelink.json
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/MovieApp.Domain.dll
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/refint/MovieApp.Domain.dll
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/MovieApp.Domain.pdb
+/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/obj/Debug/net8.0/ref/MovieApp.Domain.dll
