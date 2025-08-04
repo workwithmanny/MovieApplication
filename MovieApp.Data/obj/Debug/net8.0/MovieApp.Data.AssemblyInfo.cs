@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MovieApp.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+233f68886748dca3789e01e707769baade9788b4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5af5bf5a5872122f0105b32fb798bb62c8740572")]
 [assembly: System.Reflection.AssemblyProductAttribute("MovieApp.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MovieApp.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
