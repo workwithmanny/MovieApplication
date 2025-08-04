@@ -8,7 +8,6 @@ using System.Linq;
 
 namespace MovieApp.Api.Controllers;
 
-[Authorize] // If he wants to make the api only accessible to authenticated users
 [ApiController]
 [Route("api/[controller]")]
 public class MoviesController : ControllerBase
