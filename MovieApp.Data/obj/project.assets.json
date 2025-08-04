@@ -4612,19 +4612,23 @@
     ]
   },
   "packageFolders": {
-    "/home/kholly/.nuget/packages/": {}
+    "C:\\Users\\Caleb\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/kholly/Documents/Codes/MovieApplication/MovieApp.Data/MovieApp.Data.csproj",
+      "projectUniqueName": "C:\\Users\\Caleb\\Documents\\MovieApplication\\MovieApplication\\MovieApp.Data\\MovieApp.Data.csproj",
       "projectName": "MovieApp.Data",
-      "projectPath": "/home/kholly/Documents/Codes/MovieApplication/MovieApp.Data/MovieApp.Data.csproj",
-      "packagesPath": "/home/kholly/.nuget/packages/",
-      "outputPath": "/home/kholly/Documents/Codes/MovieApplication/MovieApp.Data/obj/",
+      "projectPath": "C:\\Users\\Caleb\\Documents\\MovieApplication\\MovieApplication\\MovieApp.Data\\MovieApp.Data.csproj",
+      "packagesPath": "C:\\Users\\Caleb\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Caleb\\Documents\\MovieApplication\\MovieApplication\\MovieApp.Data\\obj\\",
       "projectStyle": "PackageReference",
-      "configFilePaths": ["/home/kholly/.nuget/NuGet/NuGet.Config"],
-      "originalTargetFrameworks": ["net8.0"],
+      "configFilePaths": [
+        "C:\\Users\\Caleb\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
       "sources": {
         "https://api.nuget.org/v3/index.json": {}
       },
@@ -4632,14 +4636,16 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/MovieApp.Domain.csproj": {
-              "projectPath": "/home/kholly/Documents/Codes/MovieApplication/MovieApp.Domain/MovieApp.Domain.csproj"
+            "C:\\Users\\Caleb\\Documents\\MovieApplication\\MovieApplication\\MovieApp.Domain\\MovieApp.Domain.csproj": {
+              "projectPath": "C:\\Users\\Caleb\\Documents\\MovieApplication\\MovieApplication\\MovieApp.Domain\\MovieApp.Domain.csproj"
             }
           }
         }
       },
       "warningProperties": {
-        "warnAsError": ["NU1605"]
+        "warnAsError": [
+          "NU1605"
+        ]
       },
       "restoreAuditProperties": {
         "enableAudit": "true",
@@ -4690,7 +4696,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/home/kholly/dotnet/sdk/8.0.410/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.412/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

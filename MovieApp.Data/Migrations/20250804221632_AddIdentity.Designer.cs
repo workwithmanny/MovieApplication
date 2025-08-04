@@ -11,8 +11,8 @@ using MovieApp.Data;
 namespace MovieApp.Data.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20250803133523_AddIdentityTables")]
-    partial class AddIdentityTables
+    [Migration("20250804221632_AddIdentity")]
+    partial class AddIdentity
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
